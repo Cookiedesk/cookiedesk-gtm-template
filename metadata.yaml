@@ -1,0 +1,5 @@
+homepage: "https://cookiedesk.am/"
+documentation: "https://github.com/Cookiedesk/cookiedesk-gtm-template#readme"
+versions:
+  - sha: 6ffc194dfdb91f5b7679d5f06a74ee49f6d88761
+    changeNotes: Initial release.
